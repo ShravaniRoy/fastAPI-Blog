@@ -1,2 +1,12 @@
 fastapi==0.100.0
 uvicorn==0.22.0
+
+SQLAlchemy==2.0.38 #ORM is mapper- maps tables and rows to classes and objects
+#When we switch the DB, SQLAlchemy knows how to map. 
+psycopg2-binary==2.9.13 #SQLAlchemy needs an adapter to communicate with Postgresql. This is that 
+python-dotenv==1.0.0 #allows secrets in .env file
+alembic==1.11.1
+
+pydantic[email]
+passlib[bcrypt]
+#for password hashing
